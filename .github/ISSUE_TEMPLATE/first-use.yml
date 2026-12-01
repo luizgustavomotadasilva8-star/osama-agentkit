@@ -1,0 +1,21 @@
+name: First-use feedback
+description: Share a genuine installation or agent runtime experience
+title: "[Feedback]: "
+body:
+  - type: input
+    id: environment
+    attributes:
+      label: OS, Node version, AgentKit revision and agent version if applicable
+    validations:
+      required: true
+  - type: textarea
+    id: result
+    attributes:
+      label: What did you try and what actually happened?
+      description: Distinguish local demo, agent discovery and real task output. Include failures. Remove private data.
+    validations:
+      required: true
+  - type: textarea
+    id: improvements
+    attributes:
+      label: What should we improve?

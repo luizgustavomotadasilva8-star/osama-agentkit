@@ -9,3 +9,6 @@ Consulte [casos de avaliação](examples/evaluation-cases.md) e [arquitetura](do
 
 ## Avaliação
 Veja o [protocolo pareado](docs/benchmark.md). Ainda não há resultados reais de agentes.
+
+## Experimente a demonstração
+Execute `npm run demo` na cópia da branch de desenvolvimento. Veja o [guia de primeiro uso](docs/first-use.md). Envie feedback genuíno e relatos reproduzíveis; a demonstração não executa agentes.

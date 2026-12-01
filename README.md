@@ -16,3 +16,6 @@ See [architecture](docs/architecture.md), [Portuguese README](README.pt-BR.md), 
 
 ## Evaluation
 See [paired benchmark protocol](docs/benchmark.md). No measured agent results yet.
+
+## Try the local demo
+Run `npm run demo` in the development checkout. See [first-use guide](docs/first-use.md). Honest feedback and reproducible bug reports are welcome. The demo does not invoke AI agents.

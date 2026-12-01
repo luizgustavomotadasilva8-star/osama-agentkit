@@ -11,7 +11,8 @@
     "build": "tsc",
     "test": "npm run build && node --test tests/*.test.mjs",
     "validate": "node dist/cli.js validate",
-    "benchmark": "node dist/benchmark-cli.js"
+    "benchmark": "node dist/benchmark-cli.js",
+    "demo": "npm run build && node examples/demo.mjs"
   },
   "engines": {
     "node": ">=22"
@@ -22,5 +23,6 @@
   "devDependencies": {
     "typescript": "5.8.3",
     "@types/node": "22.15.3"
-  }
+  },
+  "license": "MIT"
 }
