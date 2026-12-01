@@ -1,0 +1,23 @@
+name: Bug report
+description: Report a reproducible AgentKit defect
+title: "[Bug]: "
+body:
+  - type: textarea
+    id: reproduction
+    attributes:
+      label: Reproduction steps and command
+      description: Use a disposable project. Remove secrets and private paths.
+    validations:
+      required: true
+  - type: textarea
+    id: behavior
+    attributes:
+      label: Expected and actual behavior
+    validations:
+      required: true
+  - type: input
+    id: environment
+    attributes:
+      label: OS, Node version, AgentKit revision
+    validations:
+      required: true

@@ -1,14 +1,21 @@
 # OSAMA AgentKit
-Early-stage local toolkit for inspecting reusable agent skills. Version 0.1.0 is a foundation prototype, not a production framework. No paid API is required for local validation.
-
+Experimental local toolkit for reusable AI agent skills. The proposed 0.2.0 includes ten workflow documents, a structural validator and project-local installation for Claude Code and Codex. No paid API is required for these local operations.
 ## Quick start
-Requires Node.js 22+ and npm. From the repository root:
+Node.js 22+ and npm:
 ```sh
 npm install
 npm test
 node dist/cli.js skills list
-node dist/cli.js validate
+node dist/cli.js validate --json
+node dist/cli.js install codex project-architect /path/to/project --dry-run
 ```
-The validator checks the directory name, simple front matter fields and nonempty instructions. It does not evaluate agent output, parse general YAML or guarantee compatibility with any AI provider. No provider adapters are implemented yet.
+Run from the AgentKit root. See [installation instructions](docs/install.md) for install, doctor and remove commands.
+## Scope
+Selected naming and metadata rules follow https://agentskills.io/specification. Validation is not full conformance or security certification. Installation is single-file, project-local, and non-overwriting. Actual provider discovery and agent output quality remain unverified.
+See [architecture](docs/architecture.md), [Portuguese README](README.pt-BR.md), [evaluation cases](examples/evaluation-cases.md) and [contributing](CONTRIBUTING.md). No adoption metrics are claimed. AI-assisted changes require maintainer review.
 
-See [architecture](docs/architecture.md), [Portuguese README](README.pt-BR.md) and [contributing](CONTRIBUTING.md). No adoption or impact metrics are claimed. AI-assisted implementation should be reviewed by maintainers before release.
+## Evaluation
+See [paired benchmark protocol](docs/benchmark.md). No measured agent results yet.
+
+## Try the local demo
+Run `npm run demo` in the development checkout. See [first-use guide](docs/first-use.md). Honest feedback and reproducible bug reports are welcome. The demo does not invoke AI agents.

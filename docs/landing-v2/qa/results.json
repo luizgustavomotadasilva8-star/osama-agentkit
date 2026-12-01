@@ -1,0 +1,257 @@
+{
+  "browser": "158.0.8127.0",
+  "matrix": [
+    {
+      "locale": "en-US",
+      "width": 320,
+      "height": 740,
+      "layout": [],
+      "text200": [],
+      "accessibility": {
+        "version": "4.14.1",
+        "violations": [],
+        "incomplete": []
+      },
+      "errors": [],
+      "httpErrors": [],
+      "performance": {
+        "loadMs": 78,
+        "decodedBytes": 50151,
+        "externalRequests": 0,
+        "resourceCount": 7
+      }
+    },
+    {
+      "locale": "pt-BR",
+      "width": 320,
+      "height": 740,
+      "layout": [],
+      "text200": [],
+      "accessibility": {
+        "version": "4.14.1",
+        "violations": [],
+        "incomplete": []
+      },
+      "errors": [],
+      "httpErrors": [],
+      "performance": {
+        "loadMs": 42,
+        "decodedBytes": 50151,
+        "externalRequests": 0,
+        "resourceCount": 7
+      }
+    },
+    {
+      "locale": "es-ES",
+      "width": 320,
+      "height": 740,
+      "layout": [],
+      "text200": [],
+      "accessibility": {
+        "version": "4.14.1",
+        "violations": [],
+        "incomplete": []
+      },
+      "errors": [],
+      "httpErrors": [],
+      "performance": {
+        "loadMs": 45,
+        "decodedBytes": 50151,
+        "externalRequests": 0,
+        "resourceCount": 7
+      }
+    },
+    {
+      "locale": "en-US",
+      "width": 390,
+      "height": 844,
+      "layout": [],
+      "text200": [],
+      "accessibility": {
+        "version": "4.14.1",
+        "violations": [],
+        "incomplete": []
+      },
+      "errors": [],
+      "httpErrors": [],
+      "performance": {
+        "loadMs": 58,
+        "decodedBytes": 50151,
+        "externalRequests": 0,
+        "resourceCount": 7
+      }
+    },
+    {
+      "locale": "pt-BR",
+      "width": 390,
+      "height": 844,
+      "layout": [],
+      "text200": [],
+      "accessibility": {
+        "version": "4.14.1",
+        "violations": [],
+        "incomplete": []
+      },
+      "errors": [],
+      "httpErrors": [],
+      "performance": {
+        "loadMs": 55,
+        "decodedBytes": 50151,
+        "externalRequests": 0,
+        "resourceCount": 7
+      }
+    },
+    {
+      "locale": "es-ES",
+      "width": 390,
+      "height": 844,
+      "layout": [],
+      "text200": [],
+      "accessibility": {
+        "version": "4.14.1",
+        "violations": [],
+        "incomplete": []
+      },
+      "errors": [],
+      "httpErrors": [],
+      "performance": {
+        "loadMs": 50,
+        "decodedBytes": 50151,
+        "externalRequests": 0,
+        "resourceCount": 7
+      }
+    },
+    {
+      "locale": "en-US",
+      "width": 768,
+      "height": 1024,
+      "layout": [],
+      "text200": [],
+      "accessibility": {
+        "version": "4.14.1",
+        "violations": [],
+        "incomplete": []
+      },
+      "errors": [],
+      "httpErrors": [],
+      "performance": {
+        "loadMs": 40,
+        "decodedBytes": 50151,
+        "externalRequests": 0,
+        "resourceCount": 7
+      }
+    },
+    {
+      "locale": "pt-BR",
+      "width": 768,
+      "height": 1024,
+      "layout": [],
+      "text200": [],
+      "accessibility": {
+        "version": "4.14.1",
+        "violations": [],
+        "incomplete": []
+      },
+      "errors": [],
+      "httpErrors": [],
+      "performance": {
+        "loadMs": 51,
+        "decodedBytes": 50151,
+        "externalRequests": 0,
+        "resourceCount": 7
+      }
+    },
+    {
+      "locale": "es-ES",
+      "width": 768,
+      "height": 1024,
+      "layout": [],
+      "text200": [],
+      "accessibility": {
+        "version": "4.14.1",
+        "violations": [],
+        "incomplete": []
+      },
+      "errors": [],
+      "httpErrors": [],
+      "performance": {
+        "loadMs": 40,
+        "decodedBytes": 50151,
+        "externalRequests": 0,
+        "resourceCount": 7
+      }
+    },
+    {
+      "locale": "en-US",
+      "width": 1440,
+      "height": 900,
+      "layout": [],
+      "text200": [],
+      "accessibility": {
+        "version": "4.14.1",
+        "violations": [],
+        "incomplete": []
+      },
+      "errors": [],
+      "httpErrors": [],
+      "performance": {
+        "loadMs": 42,
+        "decodedBytes": 50151,
+        "externalRequests": 0,
+        "resourceCount": 7
+      }
+    },
+    {
+      "locale": "pt-BR",
+      "width": 1440,
+      "height": 900,
+      "layout": [],
+      "text200": [],
+      "accessibility": {
+        "version": "4.14.1",
+        "violations": [],
+        "incomplete": []
+      },
+      "errors": [],
+      "httpErrors": [],
+      "performance": {
+        "loadMs": 36,
+        "decodedBytes": 50151,
+        "externalRequests": 0,
+        "resourceCount": 7
+      }
+    },
+    {
+      "locale": "es-ES",
+      "width": 1440,
+      "height": 900,
+      "layout": [],
+      "text200": [],
+      "accessibility": {
+        "version": "4.14.1",
+        "violations": [],
+        "incomplete": []
+      },
+      "errors": [],
+      "httpErrors": [],
+      "performance": {
+        "loadMs": 45,
+        "decodedBytes": 50151,
+        "externalRequests": 0,
+        "resourceCount": 7
+      }
+    }
+  ],
+  "interactions": [
+    "Skip link and complete visible keyboard focus order",
+    "en-US \u2192 pt-BR with native keyboard activation and exact clipboard",
+    "en-US \u2192 es-ES with native keyboard activation and exact clipboard",
+    "pt-BR \u2192 en-US with native keyboard activation and exact clipboard",
+    "pt-BR \u2192 es-ES with native keyboard activation and exact clipboard",
+    "es-ES \u2192 en-US with native keyboard activation and exact clipboard",
+    "es-ES \u2192 pt-BR with native keyboard activation and exact clipboard",
+    "Persisted and invalid preferences on reload; reduced motion",
+    "Blocked storage, regional browser preference, simulated clipboard refusal and feedback reset",
+    "English fallback, catalog, visible commands and quick-start navigation without JavaScript"
+  ]
+}

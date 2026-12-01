@@ -1,2 +1,6 @@
 # Architecture / Arquitetura
-0.1.0: CLI -> inspect() -> local skill directories -> findings and exit status. No network, external model calls, install or orchestration. The validator supports a restricted front matter subset; JSON Schema and full YAML support are planned. Future modules: WebForge, Context, Auditor, Orchestrator. Provider adapters require separate integration tests. Keep local validation independent of paid services. Acceptance: valid catalog exits 0, invalid catalog exits 1, unknown command exits 2.
+0.2.0 proposal: CLI -> local inspector -> YAML parser -> text/JSON findings; CLI -> install module -> provider-specific project directory.
+The validator checks selected Agent Skills rules plus local constraints, not full conformance. The installer supports single-file skills in existing projects, refuses overwrites, and records a checksum for conservative removal. It does not execute instructions or call agents. Assumes trusted local filesystem without concurrent mutation; not a sandbox.
+Reference: https://agentskills.io/specification
+See [installation](install.md). Future: runtime smoke tests, richer metadata validation, supporting files and benchmark evidence.
+Exit codes: 0 success; 1 findings or operational failure; 2 unsupported command.

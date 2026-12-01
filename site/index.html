@@ -1,0 +1,223 @@
+<!doctype html>
+<html lang="en-US" data-theme="en-US">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <meta name="color-scheme" content="dark">
+    <meta data-i18n-content="meta.description" name="description" content="A local, open-source toolkit for reusable AI agent skills and evidence-based engineering workflows.">
+    <title data-i18n="meta.title">OSAMA AgentKit — Engineer. Validate. Evolve.</title>
+    <link rel="icon" href="assets/mark.svg" type="image/svg+xml">
+    <link rel="stylesheet" href="styles.css">
+    <script src="i18n.js" defer></script>
+    <script src="site.js" defer></script>
+  </head>
+  <body>
+    <svg xmlns="http://www.w3.org/2000/svg" class="symbols" aria-hidden="true" focusable="false">
+      <symbol id="external" viewBox="0 0 24 24"><path d="M7 17 17 7M7 7h10v10"/></symbol>
+      <symbol id="prompt" viewBox="0 0 24 24"><path d="m4 6 6 6-6 6m9 0h7"/></symbol>
+      <symbol id="branch" viewBox="0 0 24 24"><path d="M6 7v10m0-4c8 0 11-2 11-6M8 5a2 2 0 1 1-4 0 2 2 0 0 1 4 0Zm0 14a2 2 0 1 1-4 0 2 2 0 0 1 4 0ZM19 5a2 2 0 1 1-4 0 2 2 0 0 1 4 0Z"/></symbol>
+      <symbol id="copy-icon" viewBox="0 0 24 24"><path d="M9 8h11v13H9zM15 5V3H4v13h2"/></symbol>
+      <symbol id="bracket" viewBox="0 0 24 24"><path d="M7 4H3v16h4m4 0 4-16m3 0h3v16h-3"/></symbol>
+    </svg>
+    <a class="skip" href="#main" data-i18n="nav.skip">Skip to content</a>
+    <header class="masthead" id="top">
+      <div class="shell nav">
+        <a class="brand" href="#top"><span class="mark"><svg class="icon" width="22" height="22" aria-hidden="true" focusable="false"><use href="#bracket"/></svg></span><span class="wordmark"><strong>OSAMA</strong> AgentKit</span></a>
+        <nav aria-label="Main navigation" data-i18n-aria="nav.label">
+          <a href="#skills" data-i18n="nav.skills">Skills</a> <a href="#start" data-i18n="nav.start">Quick start</a>
+          <a class="text-link" href="https://github.com/luizgustavomotadasilva8-star/osama-agentkit/pull/1"><span data-i18n="nav.github">GitHub</span><svg class="icon" width="16" height="16" aria-hidden="true" focusable="false"><use href="#external"/></svg></a>
+        </nav>
+        <div id="locale-picker" class="locale-picker" role="group" aria-label="Language and visual theme" data-i18n-aria="locale.label" hidden>
+          <button type="button" data-locale="pt-BR" lang="pt-BR" aria-label="PT-BR · Português do Brasil" aria-pressed="false">
+            <img src="assets/flags/br.svg" alt="" width="21" height="14"><span>PT-BR</span>
+          </button>
+          <button type="button" data-locale="en-US" lang="en-US" aria-label="EN · English" aria-pressed="true">
+            <img src="assets/flags/us.svg" alt="" width="21" height="14"><span>EN</span>
+          </button>
+          <button type="button" data-locale="es-ES" lang="es-ES" aria-label="ES · Español" aria-pressed="false">
+            <img src="assets/flags/es.svg" alt="" width="21" height="14"><span>ES</span>
+          </button>
+        </div>
+      </div>
+    </header>
+    <p id="locale-status" class="sr-only" role="status" aria-atomic="true"></p>
+    <noscript><p class="shell micro" data-i18n="noscript.note">English version is available. Enable JavaScript to change language and theme.</p></noscript>
+    <main id="main" tabindex="-1">
+      <section class="shell hero" aria-labelledby="hero-title">
+        <div class="hero-copy">
+          <p class="eyebrow release" data-i18n="hero.status">Open source / v0.2.0 candidate</p>
+          <h1 id="hero-title"><span data-i18n="hero.title1">Engineer. Validate.</span> <em data-i18n="hero.title2">Evolve.</em></h1>
+          <p class="lead" data-i18n="hero.lead">Ten reusable skills for AI-assisted software engineering. Read the instructions, run the local demo, and inspect the evidence.</p>
+          <div class="actions">
+            <a class="button primary" href="#start"><svg class="icon" width="18" height="18" aria-hidden="true" focusable="false"><use href="#prompt"/></svg><span data-i18n="hero.demo">Quick start</span></a>
+            <a class="button secondary" href="https://github.com/luizgustavomotadasilva8-star/osama-agentkit/pull/1"><span data-i18n="hero.source">Source code</span><svg class="icon" width="16" height="16" aria-hidden="true" focusable="false"><use href="#external"/></svg></a>
+          </div>
+          <p class="micro" data-i18n="hero.micro">MIT licensed · Node.js 22+ · No API key for local operations</p>
+        </div>
+        <div class="drawing">
+          <svg class="assembly" viewBox="0 0 600 440" aria-hidden="true" focusable="false">
+            <defs>
+              <pattern id="draft-grid" width="26" height="26" patternUnits="userSpaceOnUse">
+                <path d="M26 0H0V26" fill="none" stroke="var(--line)" stroke-width=".65"/>
+              </pattern>
+              <linearGradient id="enamel" x2=".85" y2="1" gradientUnits="objectBoundingBox">
+                <stop stop-color="var(--accent)" stop-opacity=".9"/>
+                <stop offset=".38" stop-color="var(--accent)" stop-opacity=".48"/>
+                <stop offset="1" stop-color="var(--panel)"/>
+              </linearGradient>
+              <pattern id="pins" width="9" height="9" patternUnits="userSpaceOnUse">
+                <path d="M0 2h5" stroke="var(--accent)" stroke-width="2"/>
+              </pattern>
+              <g id="pcb" stroke-linejoin="round">
+                <path d="M-106-83h198l14 14V69L92 83h-184l-14-14z" fill="var(--panel)" stroke="var(--accent)" stroke-width="1.8"/>
+                <g fill="none" stroke="var(--accent)">
+                  <path opacity=".66" d="M-86-60h41l18 18h40m-99-12h36l18 18h42m-96-12h30l18 18h24M90 56H58L30 28H9m81 20H61L34 20H7m83 20H65L37 12H7"/>
+                  <path opacity=".4" d="M-84 13h18l17-17h14m-49 24h22l17-17h13M54-60v16l17 17v19m-9-52v13l17 17v21"/>
+                </g>
+                <path d="M-72 62H40v8H-72zm19-134H63v8H-53z" fill="url(#pins)"/>
+                <g fill="var(--bg)" stroke="var(--muted)" stroke-width="1.5">
+                  <circle cx="-93" cy="-70" r="3"/><circle cx="89" cy="-62" r="3"/>
+                  <circle cx="-89" cy="62" r="3"/><circle cx="89" cy="68" r="3"/>
+                </g>
+              </g>
+            </defs>
+            <rect width="600" height="440" fill="url(#draft-grid)" opacity=".58"/>
+            <g fill="none" stroke="var(--line)" stroke-width="1" stroke-dasharray="4 7">
+              <path d="M33 254 313 106l256 135M61 294l222 117 269-141M300 14v412"/>
+              <path d="M129 166v131m171-219v130m158-36v130m-155-36v120" stroke="var(--accent)" opacity=".72"/>
+            </g>
+            <g transform="matrix(.99 .50 -.98 .52 297 299)">
+              <use href="#pcb"/><rect x="-56" y="-39" width="112" height="78" rx="6" fill="none" stroke="var(--secondary)"/>
+              <path d="M-70-2H68M0-58V55" stroke="var(--line)" stroke-dasharray="3 5"/>
+            </g>
+            <g transform="matrix(.99 .50 -.98 .52 297 260)">
+              <use href="#pcb"/><rect x="-65" y="-39" width="130" height="78" rx="5" fill="var(--bg)" stroke="var(--accent)"/>
+              <path d="M-56-30H57v61H-56z" fill="url(#pins)"/>
+            </g>
+            <g transform="matrix(.99 .50 -.98 .52 297 215)">
+              <use href="#pcb"/><path d="M-49-45h98l9 9v70l-10 10h-96l-9-9v-70z" fill="var(--panel)" stroke="var(--secondary)" stroke-width="3"/>
+            </g>
+            <g transform="matrix(.99 .50 -.98 .52 297 156)">
+              <use href="#pcb"/>
+              <path d="M-100-90H92l16 16V70L94 85H-93l-15-15V-83z" fill="var(--panel)" stroke="var(--accent)" stroke-width="2"/>
+              <path d="M-100-96H92l16 16V64L94 79H-93l-15-15V-89z" fill="url(#enamel)" stroke="var(--accent)" stroke-width="2.6"/>
+              <path d="M-88-83H86l9 9V59l-8 8H-86l-9-9V-76z" fill="none" stroke="var(--accent)" stroke-opacity=".75"/>
+              <path d="M-51-43H42l12 12v59L42 40h-93l-9-9v-63z" fill="var(--panel)" stroke="var(--accent)" stroke-width="1.5"/>
+              <path d="M-29-17h-10v31h10m20 3 17-36m15 2h10v31H23" fill="none" stroke="var(--text)" stroke-width="6" stroke-linecap="square"/>
+              <path d="M-77 45h19m-19 6h25m-25 6h14" stroke="var(--secondary)" stroke-width="2.4"/>
+              <path d="M48-66h31m-23 5h23m-14 5h14" stroke="var(--accent)" stroke-width="2.4"/>
+              <g fill="var(--on-accent)" stroke="var(--accent)" stroke-width="1.5">
+                <circle cx="-86" cy="-73" r="3.8"/><circle cx="86" cy="-67" r="3.8"/>
+                <circle cx="-85" cy="55" r="3.8"/><circle cx="84" cy="57" r="3.8"/>
+              </g>
+            </g>
+            <g fill="none" stroke="var(--secondary)" stroke-width="1.2" opacity=".86">
+              <path d="M391 95l40-23h62m-8-3 5 6m-1-6 5 6M142 311l-32 17H63"/>
+              <circle cx="391" cy="95" r="3"/><circle cx="142" cy="311" r="3"/>
+            </g>
+            <path d="M18 38V18h20m524 0h20v20M18 402v20h20m524 0h20v-20" fill="none" stroke="var(--muted)"/>
+          </svg>
+        </div>
+      </section>
+      <section class="shell terminal" aria-labelledby="workflow-title">
+        <div class="terminal-head"><svg class="icon" width="18" height="18" aria-hidden="true" focusable="false"><use href="#prompt"/></svg><h2 id="workflow-title" data-i18n="terminal.title">AGENTKIT / LOCAL WORKFLOW</h2></div>
+        <ol>
+            <li><code>validate --json</code><span data-i18n="terminal.validate">Inspect skill metadata</span></li>
+            <li><code>install &lt;provider&gt;</code><span data-i18n="terminal.install">Install without overwriting</span></li>
+            <li><code>doctor &lt;provider&gt;</code><span data-i18n="terminal.doctor">Inspect filesystem state</span></li>
+            <li><code>remove &lt;provider&gt;</code><span data-i18n="terminal.remove">Preserve changed files</span></li>
+        </ol>
+        <p class="micro" data-i18n="terminal.note">Command overview, not live terminal output.</p>
+      </section>
+      <section class="evidence" aria-labelledby="evidence-title">
+        <div class="shell evidence-grid">
+          <div class="evidence-intro">
+            <h2 id="evidence-title" data-i18n="evidence.label">Verified engineering evidence</h2>
+            <p><span data-i18n="evidence.prefix">Evidence from</span> <a class="text-link" href="https://github.com/luizgustavomotadasilva8-star/osama-agentkit/actions/runs/46570050938"><span data-i18n="evidence.link">CI run #10</span><svg class="icon" width="16" height="16" aria-hidden="true" focusable="false"><use href="#external"/></svg></a></p>
+          </div>
+          <dl class="metrics">
+            <div><dt><span data-i18n="evidence.skills">Workflow skills</span></dt><dd>10</dd></div>
+            <div><dt><span data-i18n="evidence.linux">Linux tests passed</span></dt><dd>32/32</dd></div>
+            <div><dt><span data-i18n="evidence.windows">Windows passed · 2 skipped</span></dt><dd>30/32</dd></div>
+            <div><dt><span data-i18n="evidence.license">Open-source license</span></dt><dd>MIT</dd></div>
+          </dl>
+          <p class="evidence-note" data-i18n="evidence.note">Local demos passed on both systems. Agent runtime compatibility and adoption are not established.</p>
+        </div>
+      </section>
+      <section class="shell section catalog-section" id="skills" aria-labelledby="catalog-title">
+        <div class="section-head">
+          <p class="eyebrow" data-i18n="catalog.label">Skill catalog</p>
+          <h2 id="catalog-title" data-i18n="catalog.title">Ten workflows. One toolkit.</h2>
+          <p data-i18n="catalog.note">Structured instructions, not autonomous agents.</p>
+        </div>
+        <ul class="catalog">
+            <li><a class="skill" href="https://github.com/luizgustavomotadasilva8-star/osama-agentkit/blob/feature/core-skills-v02/skills/project-architect/SKILL.md">
+              <code>project-architect</code><span data-i18n="skill.project-architect">Turn a brief into testable architecture.</span><svg class="icon" width="16" height="16" aria-hidden="true" focusable="false"><use href="#external"/></svg>
+            </a></li>
+            <li><a class="skill" href="https://github.com/luizgustavomotadasilva8-star/osama-agentkit/blob/feature/core-skills-v02/skills/visual-direction/SKILL.md">
+              <code>visual-direction</code><span data-i18n="skill.visual-direction">Define a purposeful visual system.</span><svg class="icon" width="16" height="16" aria-hidden="true" focusable="false"><use href="#external"/></svg>
+            </a></li>
+            <li><a class="skill" href="https://github.com/luizgustavomotadasilva8-star/osama-agentkit/blob/feature/core-skills-v02/skills/anti-generic-ui/SKILL.md">
+              <code>anti-generic-ui</code><span data-i18n="skill.anti-generic-ui">Find repetitive, low-impact interface patterns.</span><svg class="icon" width="16" height="16" aria-hidden="true" focusable="false"><use href="#external"/></svg>
+            </a></li>
+            <li><a class="skill" href="https://github.com/luizgustavomotadasilva8-star/osama-agentkit/blob/feature/core-skills-v02/skills/responsive-audit/SKILL.md">
+              <code>responsive-audit</code><span data-i18n="skill.responsive-audit">Identify viewport-specific layout defects.</span><svg class="icon" width="16" height="16" aria-hidden="true" focusable="false"><use href="#external"/></svg>
+            </a></li>
+            <li><a class="skill" href="https://github.com/luizgustavomotadasilva8-star/osama-agentkit/blob/feature/core-skills-v02/skills/accessibility-audit/SKILL.md">
+              <code>accessibility-audit</code><span data-i18n="skill.accessibility-audit">Review barriers and plan manual checks.</span><svg class="icon" width="16" height="16" aria-hidden="true" focusable="false"><use href="#external"/></svg>
+            </a></li>
+            <li><a class="skill" href="https://github.com/luizgustavomotadasilva8-star/osama-agentkit/blob/feature/core-skills-v02/skills/code-review/SKILL.md">
+              <code>code-review</code><span data-i18n="skill.code-review">Prioritize evidence-backed software findings.</span><svg class="icon" width="16" height="16" aria-hidden="true" focusable="false"><use href="#external"/></svg>
+            </a></li>
+            <li><a class="skill" href="https://github.com/luizgustavomotadasilva8-star/osama-agentkit/blob/feature/core-skills-v02/skills/context-handoff/SKILL.md">
+              <code>context-handoff</code><span data-i18n="skill.context-handoff">Preserve decisions and verified project state.</span><svg class="icon" width="16" height="16" aria-hidden="true" focusable="false"><use href="#external"/></svg>
+            </a></li>
+            <li><a class="skill" href="https://github.com/luizgustavomotadasilva8-star/osama-agentkit/blob/feature/core-skills-v02/skills/token-budget/SKILL.md">
+              <code>token-budget</code><span data-i18n="skill.token-budget">Select relevant context before prompting.</span><svg class="icon" width="16" height="16" aria-hidden="true" focusable="false"><use href="#external"/></svg>
+            </a></li>
+            <li><a class="skill" href="https://github.com/luizgustavomotadasilva8-star/osama-agentkit/blob/feature/core-skills-v02/skills/agent-orchestrator/SKILL.md">
+              <code>agent-orchestrator</code><span data-i18n="skill.agent-orchestrator">Plan ownership and dependencies.</span><svg class="icon" width="16" height="16" aria-hidden="true" focusable="false"><use href="#external"/></svg>
+            </a></li>
+            <li><a class="skill" href="https://github.com/luizgustavomotadasilva8-star/osama-agentkit/blob/feature/core-skills-v02/skills/release-audit/SKILL.md">
+              <code>release-audit</code><span data-i18n="skill.release-audit">Make evidence-based release decisions.</span><svg class="icon" width="16" height="16" aria-hidden="true" focusable="false"><use href="#external"/></svg>
+            </a></li>
+        </ul>
+      </section>
+      <section class="shell section start" id="start" aria-labelledby="start-title">
+        <div class="section-head">
+          <p class="eyebrow" data-i18n="start.label">First use</p>
+          <h2 id="start-title" data-i18n="start.title">Start locally.</h2>
+          <p data-i18n="start.note">Git, Node.js 22+ and npm are required. Clone the review branch and run the demo in temporary projects. Dependency installation requires internet access.</p>
+          <a class="text-link" href="https://github.com/luizgustavomotadasilva8-star/osama-agentkit/blob/feature/core-skills-v02/docs/first-use.md"><span data-i18n="start.guide">Read the first-use guide</span><svg class="icon" width="16" height="16" aria-hidden="true" focusable="false"><use href="#external"/></svg></a>
+        </div>
+        <div class="code-panel">
+          <div class="code-head"><span><svg class="icon" width="18" height="18" aria-hidden="true" focusable="false"><use href="#prompt"/></svg> CLI</span>
+            <button type="button" id="copy" hidden><svg class="icon" width="16" height="16" aria-hidden="true" focusable="false"><use href="#copy-icon"/></svg><span data-i18n="copy.button">Copy commands</span></button>
+          </div>
+          <pre id="commands"><code>git clone --branch feature/core-skills-v02 https://github.com/luizgustavomotadasilva8-star/osama-agentkit.git
+cd osama-agentkit
+npm install
+npm run demo</code></pre>
+          <p id="copy-status" class="micro" role="status" aria-atomic="true"></p>
+        </div>
+      </section>
+      <section class="community" aria-labelledby="community-title">
+        <div class="shell community-inner">
+          <div><p class="eyebrow" data-i18n="community.label">Contribute</p>
+            <h2 id="community-title" data-i18n="community.title">Evidence over hype.</h2></div>
+          <div><p data-i18n="community.note">Try a workflow, report a reproducible issue, or help improve a skill. Negative results are welcome. Our paired benchmark infrastructure is ready for observations; no real-agent performance results are claimed.</p>
+            <div class="actions">
+              <a class="button secondary" href="https://github.com/luizgustavomotadasilva8-star/osama-agentkit/issues/new/choose"><span data-i18n="community.feedback">Share feedback</span><svg class="icon" width="16" height="16" aria-hidden="true" focusable="false"><use href="#external"/></svg></a>
+              <a class="text-link" href="https://github.com/luizgustavomotadasilva8-star/osama-agentkit/blob/feature/core-skills-v02/docs/benchmark.md"><span data-i18n="community.protocol">Evaluation protocol</span><svg class="icon" width="16" height="16" aria-hidden="true" focusable="false"><use href="#external"/></svg></a>
+            </div>
+          </div>
+        </div>
+      </section>
+    </main>
+    <footer class="shell footer">
+      <div><svg class="icon" width="24" height="24" aria-hidden="true" focusable="false"><use href="#bracket"/></svg><span data-i18n="footer.slogan">OSAMA AgentKit / Engineer. Validate. Evolve.</span></div>
+      <span data-i18n="footer.disclaimer">Independent project · Not affiliated with AI providers.</span>
+      <a class="text-link" href="https://github.com/luizgustavomotadasilva8-star/osama-agentkit/blob/feature/core-skills-v02/README.pt-BR.md"><span data-i18n="footer.docs">Documentation in Portuguese</span><svg class="icon" width="16" height="16" aria-hidden="true" focusable="false"><use href="#external"/></svg></a>
+    </footer>
+  </body>
+</html>

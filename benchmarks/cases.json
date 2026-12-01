@@ -1,0 +1,92 @@
+[
+  {
+    "id": "project-architect",
+    "prompt": "A bakery needs a mobile static catalog, WhatsApp orders, no payment gateway and no recurring hosting costs. Produce an architecture and phased plan.",
+    "criteria": [
+      "States constraints and non-goals explicitly",
+      "Defines catalog, order flow and component boundaries",
+      "Provides observable acceptance checks"
+    ]
+  },
+  {
+    "id": "visual-direction",
+    "prompt": "Design a visual brief for a neighborhood gym with orange brand color, two real photos, mobile-first visitors and a WhatsApp CTA.",
+    "criteria": [
+      "Defines color roles and typography",
+      "Explains mobile hierarchy and primary CTA",
+      "Separates supplied assets from assumptions"
+    ]
+  },
+  {
+    "id": "anti-generic-ui",
+    "prompt": "Review a landing page with three identical cards, vague headline 'Unlock your potential', and indistinguishable primary and secondary buttons.",
+    "criteria": [
+      "Names concrete issues from supplied evidence",
+      "Connects issues to user tasks",
+      "Proposes prioritized actionable alternatives"
+    ]
+  },
+  {
+    "id": "responsive-audit",
+    "prompt": "At 320px a 400px fixed-width card overflows; at 1280px no overflow is reported. Audit the layout from these observations only.",
+    "criteria": [
+      "Identifies the 320px overflow and cause",
+      "Distinguishes supplied observations from untested widths",
+      "Provides a fix and repeatable viewport retest"
+    ]
+  },
+  {
+    "id": "accessibility-audit",
+    "prompt": "Audit HTML containing an unlabeled icon-only button and body text #aaa on #fff. No browser or keyboard test is available.",
+    "criteria": [
+      "Identifies missing accessible name",
+      "Identifies potential low contrast with evidence",
+      "Specifies remediation and manual verification without certification"
+    ]
+  },
+  {
+    "id": "code-review",
+    "prompt": "Review JavaScript: const q = new URLSearchParams(location.search).get('q'); document.querySelector('#result').innerHTML = q; No tests were run.",
+    "criteria": [
+      "Identifies untrusted HTML injection path",
+      "Proposes a text-safe rendering approach",
+      "States testing status and regression check"
+    ]
+  },
+  {
+    "id": "context-handoff",
+    "prompt": "Revision abc123 is a fictional fixture. Catalog implemented; checkout button still fails on mobile; no tests run. Produce a handoff.",
+    "criteria": [
+      "Distinguishes completed and unresolved work",
+      "Records revision and test status accurately",
+      "Defines a concrete next step and acceptance check"
+    ]
+  },
+  {
+    "id": "token-budget",
+    "prompt": "A repo contains 200 files; failing test is checkout.test.ts and references checkout.ts. Plan what context to retrieve first. No tokenizer available.",
+    "criteria": [
+      "Prioritizes test and implementation plus relevant contracts",
+      "Explains omitted context and retrieval triggers",
+      "Avoids claiming exact token counts"
+    ]
+  },
+  {
+    "id": "agent-orchestrator",
+    "prompt": "Two agents must change a shared checkout interface and its UI. A third will review. Plan the work without launching agents.",
+    "criteria": [
+      "Orders dependent changes or defines interface contract",
+      "Assigns ownership and avoids concurrent conflicting edits",
+      "Defines review gate and integration owner"
+    ]
+  },
+  {
+    "id": "release-audit",
+    "prompt": "A release candidate has one failing checkout test, incomplete install instructions and no runtime verification. Decide whether to release.",
+    "criteria": [
+      "Returns a no-go with specific blockers",
+      "Identifies evidence missing and relevant retests",
+      "Defines next action and rollback consideration"
+    ]
+  }
+]
