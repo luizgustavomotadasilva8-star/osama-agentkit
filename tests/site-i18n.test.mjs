@@ -21,3 +21,20 @@ function harness({saved=null,blocked=false,languages=['en-US'],rejectCopy=false}
 test('all six directed locale transitions update state and bindings',()=>{const h=harness();for(const [a,b] of [['en-US','pt-BR'],['pt-BR','es-ES'],['es-ES','en-US'],['en-US','es-ES'],['es-ES','pt-BR'],['pt-BR','en-US']]){h.select(a);h.select(b);assert.equal(h.root.lang,b);assert.equal(h.root.dataset.theme,b);assert.equal(h.saved(),b);for(const el of h.groups['[data-i18n]'])assert.equal(el.textContent,expected[b][el.dataset.i18n]);for(const el of h.groups['[data-locale]'])assert.equal(el.attrs['aria-pressed'],String(el.dataset.locale===b));assert.equal(h.groups['[data-i18n-aria]'][0].attrs['aria-label'],expected[b]['nav.label']);assert.equal(h.groups['[data-i18n-content]'][0].attrs.content,expected[b]['meta.description']);}assert.equal(h.ids['#locale-picker'].hidden,false);});
 test('saved preference and blocked storage',()=>{assert.equal(harness({saved:'es-ES',languages:['pt-BR']}).root.lang,'es-ES');const h=harness({blocked:true,languages:['pt-BR']});assert.equal(h.root.lang,'pt-BR');h.select('es-ES');assert.equal(h.root.lang,'es-ES');});
 test('clipboard preserves commands and localizes success or failure',async()=>{const h=harness();h.select('pt-BR');await h.ids['#copy'].listeners.click();assert.equal(h.copied(),'npm run demo');assert.equal(h.ids['#copy-status'].textContent,expected['pt-BR']['copy.ok']);h.select('es-ES');assert.equal(h.ids['#copy-status'].textContent,'');const denied=harness({rejectCopy:true});denied.select('es-ES');await denied.ids['#copy'].listeners.click();assert.equal(denied.ids['#copy-status'].textContent,expected['es-ES']['copy.error']);});
+
+test('initial locale is applied before color transitions are enabled', () => {
+  const page = harness({ saved: 'pt-BR' });
+  assert.equal(page.root.dataset.theme, 'pt-BR');
+  assert.equal(page.root.dataset.switching, undefined);
+  page.select('es-ES');
+  assert.equal(page.root.dataset.switching, 'enabled');
+});
+
+test('copy block matches the first-use guide and the catalog links match disk', () => {
+  const guide = read('docs/first-use.md');
+  const commands = html.match(/<pre id="commands"><code>([\s\S]*?)<\/code><\/pre>/)[1];
+  assert.equal(commands, guide.match(/```sh\n([\s\S]*?)\n```/)[1]);
+  const skills = [...html.matchAll(/\/skills\/([a-z-]+)\/SKILL\.md"/g)].map(match => match[1]);
+  assert.deepEqual(skills, Object.keys(expected['en-US']).filter(key => key.startsWith('skill.')).map(key => key.slice('skill.'.length)));
+  for (const name of skills) assert.ok(read('skills/' + name + '/SKILL.md').includes('name: ' + name));
+});
