@@ -1,5 +1,5 @@
 # Landing Page V2 — Technical specification
-Status: approved direction; implementation pending. Baseline: commit d502e22110b566c0a48c5b632fe0d9d0b2dfe4ad.
+Status: V2 implementation committed; browser and release audits pending. Baseline: commit d502e22110b566c0a48c5b632fe0d9d0b2dfe4ad.
 ## Product decision
 One independent developer site, three language/theme experiences. Portuguese (Brazil), English (US) and Spanish (Spain). Flags are visual shortcuts paired with language names, not nationality detection. Preserve brand, anchors, URLs, skill IDs, terminal commands, evidence and scope disclaimers. Do not create claims of adoption, model quality or affiliation. Keep source links pointing to the review branch until release.
 ## Design system
