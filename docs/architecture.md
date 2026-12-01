@@ -1,0 +1,2 @@
+# Architecture / Arquitetura
+0.1.0: CLI -> inspect() -> local skill directories -> findings and exit status. No network, external model calls, install or orchestration. The validator supports a restricted front matter subset; JSON Schema and full YAML support are planned. Future modules: WebForge, Context, Auditor, Orchestrator. Provider adapters require separate integration tests. Keep local validation independent of paid services. Acceptance: valid catalog exits 0, invalid catalog exits 1, unknown command exits 2.
