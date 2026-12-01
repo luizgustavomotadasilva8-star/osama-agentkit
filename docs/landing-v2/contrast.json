@@ -1,0 +1,29 @@
+{
+  "method": "WCAG relative luminance contrast; rounded to two decimals; token pairs only",
+  "ratios": {
+    "pt-BR": {
+      "textOnBg": 18.62,
+      "mutedOnPanel": 10.05,
+      "accentOnPanel": 10.23,
+      "secondaryOnPanel": 12.07,
+      "onAccent": 11.17,
+      "focusOnPanel": 12.07
+    },
+    "en-US": {
+      "textOnBg": 18.57,
+      "mutedOnPanel": 9.68,
+      "accentOnPanel": 7.18,
+      "secondaryOnPanel": 6.44,
+      "onAccent": 8.11,
+      "focusOnPanel": 16.16
+    },
+    "es-ES": {
+      "textOnBg": 18.55,
+      "mutedOnPanel": 10,
+      "accentOnPanel": 6.7,
+      "secondaryOnPanel": 12.25,
+      "onAccent": 7.35,
+      "focusOnPanel": 12.25
+    }
+  }
+}

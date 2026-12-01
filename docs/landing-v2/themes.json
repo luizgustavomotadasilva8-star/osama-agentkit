@@ -1,0 +1,35 @@
+{
+  "pt-BR": {
+    "bg": "#080E0B",
+    "panel": "#111C16",
+    "line": "#344B3B",
+    "text": "#F8FAFC",
+    "muted": "#B6C9BC",
+    "accent": "#49E087",
+    "secondary": "#F8D447",
+    "focus": "#F8D447",
+    "onAccent": "#07120B"
+  },
+  "en-US": {
+    "bg": "#090D16",
+    "panel": "#141D2C",
+    "line": "#40516A",
+    "text": "#F8FAFC",
+    "muted": "#B8C5D8",
+    "accent": "#78A9FF",
+    "secondary": "#FF737D",
+    "focus": "#F8FAFC",
+    "onAccent": "#080F20"
+  },
+  "es-ES": {
+    "bg": "#100B0B",
+    "panel": "#221515",
+    "line": "#59403D",
+    "text": "#FFF8F0",
+    "muted": "#D7BDB8",
+    "accent": "#FF7373",
+    "secondary": "#FFD15C",
+    "focus": "#FFD15C",
+    "onAccent": "#1A0808"
+  }
+}
