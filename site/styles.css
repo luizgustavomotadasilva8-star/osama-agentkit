@@ -70,6 +70,7 @@ nav a { min-width: 44px; color: var(--text); }
 .locale-picker { max-width: 100%; flex-wrap: wrap; gap: 2px; padding: 3px; border: 1px solid var(--line); border-radius: .65rem; background: var(--panel); }
 .locale-picker button { gap: .42rem; justify-content: center; min-height: 44px; min-width: 44px; padding: .35rem .66rem; border: 1px solid transparent; border-radius: .42rem; background: transparent; color: var(--muted); font: 600 .875rem/1.1 var(--mono); }
 .locale-picker img { flex: none; }
+.locale-picker button span { white-space: nowrap; }
 .locale-picker button:hover { border-color: var(--muted); }
 .locale-picker button[aria-pressed="true"] { border-color: var(--accent); background: var(--bg); color: var(--text); text-decoration: underline; text-underline-offset: .25em; }
 .hero { display: grid; grid-template-columns: minmax(0,.98fr) minmax(0,1.02fr); align-items: center; gap: clamp(2rem, 4vw, 5rem); padding-block: clamp(2.5rem,5.2vw,5rem) clamp(2.5rem,3.8vw,4rem); }
@@ -164,7 +165,7 @@ pre code { font: inherit; }
   .mark { width: 1.9rem; height: 1.9rem; }
   nav { margin-inline: 0; gap: .55rem; }
   .locale-picker { width: 100%; }
-  .locale-picker button { flex: 1; }
+  .locale-picker button { flex: 1 1 auto; }
   .hero { padding-top: 2.1rem; }
   .terminal ol { grid-template-columns: 1fr; gap: 0; }
   .terminal li, .terminal li:first-child { border-top: 1px solid var(--line); padding: .7rem 0; }

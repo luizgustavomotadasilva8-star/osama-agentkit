@@ -31,8 +31,9 @@ test('initial locale is applied before color transitions are enabled', () => {
 });
 
 test('copy block matches the first-use guide and the catalog links match disk', () => {
-  const guide = read('docs/first-use.md');
-  const commands = html.match(/<pre id="commands"><code>([\s\S]*?)<\/code><\/pre>/)[1];
+  // HTML parsers normalize checkout line endings before copying textContent.
+  const guide = read('docs/first-use.md').replace(/\r\n/g, '\n');
+  const commands = html.replace(/\r\n/g, '\n').match(/<pre id="commands"><code>([\s\S]*?)<\/code><\/pre>/)[1];
   assert.equal(commands, guide.match(/```sh\n([\s\S]*?)\n```/)[1]);
   const skills = [...html.matchAll(/\/skills\/([a-z-]+)\/SKILL\.md"/g)].map(match => match[1]);
   assert.deepEqual(skills, Object.keys(expected['en-US']).filter(key => key.startsWith('skill.')).map(key => key.slice('skill.'.length)));
