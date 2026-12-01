@@ -1,0 +1,13 @@
+# Paired evaluation protocol / Protocolo de avaliação pareada
+Status: infrastructure only. No real-agent results yet.
+
+1. Select a case from benchmarks/cases.json and freeze the project revision and agent/model settings. Use separate fresh sessions and identical fixtures, tools, time budget and prompts. The sole intended difference is the corresponding AgentKit skill; record whether the agent actually loaded it.
+2. Alternate or randomize order AB/BA, with at least three pairs per case as an initial exploratory target. Preserve all outcomes including timeouts. Record the exact settings, date and sanitized output artifact references. Never omit a failed trial.
+3. A reviewer should assess anonymized outputs against the fixed criteria. Each rating requires a boolean and a concrete evidence note. Record task completion and regressions using predeclared case-specific definitions, and document evidence even when none are observed. Token totals must come from the same provider measurement convention; use null when unavailable. Record tokenSource.
+4. Copy benchmarks/study-template.json and fill the metadata and pairs. A pair has caseId, repetition (positive integer), order ("AB" or "BA"), control and agentkit. Each side has artifact (sanitized output reference), completed (boolean), completionEvidence (string), regressions (nonnegative count), regressionEvidence (string), tokens (nonnegative integer or null), ratings (array of {pass:boolean,evidence:string} in rubric order).
+5. Run npm run build and npm run benchmark -- path/to/study.json. A study without pairs is rejected. Review the report along with original evidence. Do not pool different models in one study.
+
+Metrics: rubric pass-rate difference in percentage points, task completion fraction, fraction of runs with at least one regression, paired rubric wins/ties/losses, and relative token change on complete token pairs only. Criteria measure rubric compliance, not an independent universal quality score. The tool validates structure and aggregates submitted observations; it cannot verify artifact contents or establish causality. No claim of statistical significance. Report coverage, sample size and limitations. Synthetic test fixtures are not benchmark results.
+
+## Português
+Use sessões novas, tarefas e configurações idênticas, alterando apenas a skill. Preserve saídas sanitizadas, resultados negativos e evidências de cada critério. Alterne a ordem dos grupos e registre se a skill foi carregada. Quando o consumo de tokens não estiver disponível, informe null. O comando agrega observações fornecidas, não executa agentes nem comprova impacto. Não publique dados privados.

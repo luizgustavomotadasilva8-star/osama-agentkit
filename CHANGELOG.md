@@ -8,3 +8,5 @@
 - Local skill inspection and CLI prototype.
 - Initial project-architect skill.
 - Node test suite and CI definition.
+
+Benchmark infrastructure for paired rubric scoring, with synthetic arithmetic tests only.

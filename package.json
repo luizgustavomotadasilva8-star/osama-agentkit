@@ -10,7 +10,8 @@
   "scripts": {
     "build": "tsc",
     "test": "npm run build && node --test tests/*.test.mjs",
-    "validate": "node dist/cli.js validate"
+    "validate": "node dist/cli.js validate",
+    "benchmark": "node dist/benchmark-cli.js"
   },
   "engines": {
     "node": ">=22"

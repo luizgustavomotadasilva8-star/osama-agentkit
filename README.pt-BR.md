@@ -6,3 +6,6 @@ Para simular instalação: `node dist/cli.js install codex project-architect /pa
 Veja [instalação](docs/install.md) para os comandos de instalação, diagnóstico e remoção. Não sobrescreve skills existentes e opera apenas em skills de arquivo único.
 A validação segue regras selecionadas de https://agentskills.io/specification, sem comprovar conformidade integral. O carregamento real nos agentes e a qualidade das respostas continuam pendentes.
 Consulte [casos de avaliação](examples/evaluation-cases.md) e [arquitetura](docs/architecture.md). Não alegamos adoção externa. Mudanças assistidas por IA exigem revisão do mantenedor.
+
+## Avaliação
+Veja o [protocolo pareado](docs/benchmark.md). Ainda não há resultados reais de agentes.

@@ -13,3 +13,6 @@ Run from the AgentKit root. See [installation instructions](docs/install.md) for
 ## Scope
 Selected naming and metadata rules follow https://agentskills.io/specification. Validation is not full conformance or security certification. Installation is single-file, project-local, and non-overwriting. Actual provider discovery and agent output quality remain unverified.
 See [architecture](docs/architecture.md), [Portuguese README](README.pt-BR.md), [evaluation cases](examples/evaluation-cases.md) and [contributing](CONTRIBUTING.md). No adoption metrics are claimed. AI-assisted changes require maintainer review.
+
+## Evaluation
+See [paired benchmark protocol](docs/benchmark.md). No measured agent results yet.
