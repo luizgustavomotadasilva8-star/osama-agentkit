@@ -1,14 +1,15 @@
 # OSAMA AgentKit
-Early-stage local toolkit for inspecting reusable agent skills. Version 0.1.0 is a foundation prototype, not a production framework. No paid API is required for local validation.
-
+Experimental local toolkit for inspecting reusable AI agent skills. The proposed 0.2.0 version includes ten workflow documents and a structural validator. It requires no paid API for local inspection.
 ## Quick start
-Requires Node.js 22+ and npm. From the repository root:
+Node.js 22+ and npm:
 ```sh
 npm install
 npm test
 node dist/cli.js skills list
 node dist/cli.js validate
+node dist/cli.js validate --json
 ```
-The validator checks the directory name, simple front matter fields and nonempty instructions. It does not evaluate agent output, parse general YAML or guarantee compatibility with any AI provider. No provider adapters are implemented yet.
-
-See [architecture](docs/architecture.md), [Portuguese README](README.pt-BR.md) and [contributing](CONTRIBUTING.md). No adoption or impact metrics are claimed. AI-assisted implementation should be reviewed by maintainers before release.
+Run from the project root. The JSON command returns names, findings and valid; exit 1 signals findings or an operational failure. Exit 2 signals an unsupported command.
+## Scope
+Selected naming and metadata rules follow https://agentskills.io/specification. Validation does not prove full conformance, security or agent output quality. The ten skills are workflow instructions, not autonomous software agents. Provider integration and real-agent evaluation remain unverified.
+See [architecture](docs/architecture.md), [Portuguese README](README.pt-BR.md), [evaluation cases](examples/evaluation-cases.md) and [contributing](CONTRIBUTING.md). No adoption metrics are claimed. AI-assisted changes require maintainer review.

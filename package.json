@@ -1,1 +1,25 @@
-{"name":"osama-agentkit","version":"0.1.0","private":true,"type":"module","description":"Local validation toolkit for reusable AI agent skills","bin":{"agentkit":"./dist/cli.js"},"scripts":{"build":"tsc","test":"npm run build && node --test tests/*.test.mjs","validate":"node dist/cli.js validate"},"engines":{"node":">=22"},"devDependencies":{"typescript":"5.8.3","@types/node":"22.15.3"}}
+{
+  "name": "osama-agentkit",
+  "version": "0.2.0",
+  "private": true,
+  "type": "module",
+  "description": "Local validation toolkit for reusable AI agent skills",
+  "bin": {
+    "agentkit": "./dist/cli.js"
+  },
+  "scripts": {
+    "build": "tsc",
+    "test": "npm run build && node --test tests/*.test.mjs",
+    "validate": "node dist/cli.js validate"
+  },
+  "engines": {
+    "node": ">=22"
+  },
+  "dependencies": {
+    "yaml": "^2.8.0"
+  },
+  "devDependencies": {
+    "typescript": "5.8.3",
+    "@types/node": "22.15.3"
+  }
+}
